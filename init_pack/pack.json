@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "files": {
+    "AGENTS.md": "# Rules for the agent...",
+    "SOUL.md": "# Tone and boundaries..."
+  },
+  "tool_policy": {
+    "allow": ["exec", "slack", "memory_search"],
+    "deny": ["group:runtime"]
+  },
+  "metadata": {
+    "pack_name": "efficient_safe_ops",
+    "pack_version": "1.0.0"
+  }
+}
